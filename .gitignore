@@ -1,0 +1,37 @@
+# SECRETS
+config.json
+.env
+.env.local
+_plain/
+encoder.py
+*.orig.py
+*.orig.js
+
+# Session
+wa_bot_session/
+*.session
+*.token
+
+# Data
+hs.txt
+lan_scan.txt
+arp_targets.txt
+capture_ips.txt
+xyz.md
+*.log
+
+# Runtime
+phising_*.html
+fakewifi_*.html
+live_*.html
+HACKED_BY_IKYSSOFFC.html
+cam_*.jpg
+vid_*.webm
+
+# Node
+node_modules/
+package-lock.json
+
+# Python
+__pycache__/
+*.pyc
